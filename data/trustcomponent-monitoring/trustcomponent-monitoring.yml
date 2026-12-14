@@ -1,0 +1,15 @@
+name: "TrustComponent Monitoring"
+description: "Hosted uptime monitoring for websites, APIs and servers, with alerts and status pages. The free plan has 10 HTTP, ping or TCP monitors checked every 5 minutes from Germany and one status page; paid plans start at €9 a month."
+source_url: "https://www.trustcomponent.com/en/products/monitoring"
+category: "Uptime & Website Monitoring"
+tags:
+  - "uptime"
+  - "website-monitoring"
+  - "status-pages"
+  - "free-plan"
+  - "freemium"
+  - "eu-hosted"
+featured: false
+icon_url: "https://icons.duckduckgo.com/ip3/www.trustcomponent.com.ico"
+markdown: "## Overview\n\nTrustComponent Monitoring, shown on the site as TrustMonitoring, checks websites, APIs and servers from outside and alerts the team when a check fails. It is run by Trustcaptcha GmbH.\n\n## Features\n\n- 16 check types on the Team and Enterprise plans, including HTTP(S), ping, TCP, DNS, SSL certificate, domain expiry, heartbeat and keyword\n- Checks from Germany by default, with the USA and Singapore on paid plans\n- Alerts by email, by SMS and voice call with prepaid credits, and through chat apps, on-call services and webhooks on paid plans\n- Hosted status pages\n\n## Pricing\n\nFree plan with 10 HTTP, ping or TCP monitors checked every 5 minutes from Germany and one status page. Paid plans start at €9 a month.\n\n## Links\n\n- Website: <https://www.trustcomponent.com/en/products/monitoring>\n- Pricing: <https://www.trustcomponent.com/en/products/monitoring/pricing>\n"
+updated_at: "2026-12-14 09:50"
